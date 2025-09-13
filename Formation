@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <!-- Meta de base -->
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CashKing AI – Gagnez 5000 € / mois en 60 jours grâce à l’IA</title>
+  <meta name="description" content="CashKing AI : une méthode simple et moderne pour générer 5000 € / mois en 60 jours grâce à l’IA – même sans expérience. Rejoignez la formation aujourd’hui !" />
+
+  <!-- Google Fonts: Inter -->
+  
+                  <li class="flex items-center justify-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="w-5 h-5 text-[#22D3EE]"><path fill-rule="evenodd" d="M16.704 5.29a1 1 0 010 1.415l-7.25 7.25a1 1 0 01-1.414 0L3.296 9.21a1 1 0 111.414-1.414l3.024 3.023 6.543-6.543a1 1 0 011.427.014z" clip-rule="evenodd"/></svg> Accès immédiat à la formation</li>
+                  <li class="flex items-center justify-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="w-5 h-5 text-[#22D3EE]"><path fill-rule="evenodd" d="M16.704 5.29a1 1 0 010 1.415l-7.25 7.25a1 1 0 01-1.414 0L3.296 9.21a1 1 0 111.414-1.414l3.024 3.023 6.543-6.543a1 1 0 011.427.014z" clip-rule="evenodd"/></svg> Garantie 30 jours</li>
+                </ul>
+
+                <!-- CTAs -->
+                <div class="mt-6 flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3">
+                  <a href="https://payhip.com/order?link=f3sQK&amp;pricing_plan=V6B70VjyGr" class="min-h-[44px] inline-flex items-center justify-center px-8 py-4 rounded-2xl bg-[#EC4899] hover:bg-[#DB2777] text-white font-semibold shadow-lg shadow-pink-200/60 hover:scale-[1.03] active:scale-[0.98] transition-transform focus:outline-none focus:ring-4 focus:ring-pink-300" role="button" aria-label="Inscrivez-vous maintenant">
+                    Inscrivez-vous maintenant !
+                  </a>
+                  
+                </div>
+
+                <!-- Trust row -->
+                <div class="mt-5 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-xs text-gray-500">
+                  <span class="inline-flex items-center gap-1"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-4 h-4"><path d="M12 1.5l8.485 4.9v9.2L12 20.5l-8.485-4.9v-9.2L12 1.5z"/></svg> Paiement sécurisé</span>
+                  <span>•</span>
+                  <span class="inline-flex items-center gap-1"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-4 h-4"><path d="M12 4.5a7.5 7.5 0 100 15 7.5 7.5 0 000-15zm-.75 3a.75.75 0 011.5 0v4.19l2.72 2.72a.75.75 0 11-1.06 1.06l-3-3A.75.75 0 0111.25 12V7.5z"/></svg> Accès immédiat</span>
+                  <span>•</span>
+                  <span class="inline-flex items-center gap-1"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-4 h-4"><path d="M12 2a10 10 0 100 20 10 10 0 000-20zm1 6H8v8h8V9h-3V8z"/></svg> Garantie 30 jours</span>
+                </div>
+
+                <p class="mt-4 text-center text-sm text-gray-600">Garantie 30 jours satisfait ou remboursé. Les résultats dépendent de votre engagement.</p>
+              </div>
+            </div>
+          </div>
+          <!-- /CARD -->
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================= Footer ======================= -->
+  <footer class="py-10 border-t border-[#E5E7EB] bg-white" role="contentinfo">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-4">
+      <p class="text-sm text-gray-600">© 2025 CashKing AI. Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <!-- ======================= Scripts ======================= -->
+  <script>
+    // --------- Urgence quotidienne (deadline locale 23:59, reset auto) ----------
+    (function() {
+      function getDailyDeadline() {
+        const now = new Date();
+        const dl = new Date(now);
+        dl.setHours(23, 59, 0, 0);
+        if (dl.getTime() <= now.getTime()) {
+          dl.setDate(dl.getDate() + 1); // si passé, bascule à demain 23:59
+        }
+        return dl;
+      }
+      function fmtDate(d) {
+        const dd = String(d.getDate()).padStart(2,'0');
+        const mm = String(d.getMonth()+1).padStart(2,'0');
+        const yyyy = d.getFullYear();
+        return `${dd}/${mm}/${yyyy}`;
+      }
+
+      let deadline = getDailyDeadline();
+
+      function paintBannerDate() {
+        const el = document.getElementById('banner-date');
+        if (el) el.textContent = fmtDate(deadline);
+      }
+
+      function tick() {
+        const now = new Date();
+        if (now >= deadline) {
+          // Reset quotidien
+          deadline = getDailyDeadline();
+          paintBannerDate();
+        }
+        const ms = Math.max(deadline - now, 0);
+        const hours   = Math.floor((ms % (1000*60*60*24)) / (1000*60*60));
+        const minutes = Math.floor((ms % (1000*60*60)) / (1000*60));
+        const seconds = Math.floor((ms % (1000*60)) / 1000);
+        const out = `${hours}h ${minutes}m ${seconds}s`;
+
+        const main = document.getElementById('countdown');
+        if (main) main.textContent = out;
+
+        const mini = document.getElementById('mini-countdown');
+        if (mini) mini.textContent = out;
+      }
+
+      paintBannerDate();
+      tick();
+      setInterval(tick, 1000);
+    })();
+
+    // -- Cache-busting du logo externe (fallback inline déjà géré via onerror) --
+    (function(){
+      var el = document.getElementById('brand-logo');
+      if(!el) return;
+      try {
+        var u = new URL(el.src, window.location.href);
+        u.searchParams.set('ts', Date.now());
+        el.src = u.toString();
+      } catch(e) {}
+    })();
+  </script>
+</body>
+</html>
